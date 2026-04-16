@@ -1,5 +1,5 @@
 # 🍽️ Restaurant Review Sentiment Analysis  
-**Author:** Nitish Raj Vinnakota | [LinkedIn](https://linkedin.com/in/vnr-nitish)
+**Author:** Praharsha Siripurapu | [LinkedIn](https://www.linkedin.com/in/praharsha-siripurapu-0416b332a/)
 
 ---
 
@@ -82,8 +82,8 @@ To automate sentiment detection on restaurant reviews and help businesses:
 
 ## 📫 Contact
 
-📧 **Email:** nvinnako2@gitam.in  
-🔗 **LinkedIn:** [linkedin.com/in/vnr-nitish](https://linkedin.com/in/vnr-nitish)
+📧 **Email:** psiripur@gitam.in
+🔗 **LinkedIn:** [linkedin.com/in/vnr-nitish](https://www.linkedin.com/in/praharsha-siripurapu-0416b332a/)
 
 ---
 
