@@ -83,7 +83,7 @@ To automate sentiment detection on restaurant reviews and help businesses:
 ## 📫 Contact
 
 📧 **Email:** psiripur@gitam.in
-🔗 **LinkedIn:** [linkedin.com/in/vnr-nitish](https://www.linkedin.com/in/praharsha-siripurapu-0416b332a/)
+🔗 **LinkedIn:** (https://www.linkedin.com/in/praharsha-siripurapu-0416b332a/)
 
 ---
 
